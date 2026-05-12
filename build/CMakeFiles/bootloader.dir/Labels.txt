@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/CMakeFiles/bootloader
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/CMakeFiles/bootloader.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/CMakeFiles/bootloader-complete.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/ACME_Abi_projects/esp32_camera/crct_final_motion_det_with_server_id_upload/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

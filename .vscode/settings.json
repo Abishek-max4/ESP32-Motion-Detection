@@ -1,0 +1,11 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPathWin": "C:\\Espressif\\esp-idf",
+    "idf.pythonInstallPath": "C:\\Users\\bhuvi\\.espressif\\tools\\idf-python\\3.8.7\\python.exe",
+    "idf.openOcdConfigs": [
+        "board/esp32-wrover-kit-3.3v.cfg"
+    ],
+    "idf.toolsPathWin": "C:\\Users\\bhuvi\\.espressif",
+    "idf.portWin": "COM6",
+    "idf.flashType": "UART"
+}
